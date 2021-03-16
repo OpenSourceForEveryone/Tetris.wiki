@@ -10,20 +10,20 @@ part of your existing Microsoft 365 subscription.
 
 ![](./images/TetrisCompose.gif)
 
-* [Solution Overview](Solution-overview.md)
+* [Solution Overview](Solution-overview)
 
 * Deploying the app
 
-  * [Deployment guide](Deployment-guide.md)
+  * [Deployment guide](Deployment-guide)
 
-  * [Troubleshooting](Troubleshooting.md)
+  * [Troubleshooting](Troubleshooting)
 
-  * [Continuous Deployment](Continuous-deployment.md)
+  * [Continuous Deployment](Continuous-deployment)
 
-* [Architecture](Solution-overview.md)
+* [Architecture](Solution-overview)
 
-* [Extending Tetris App Template](Taking-it-further.md)
+* [Extending Tetris App Template](Taking-it-further)
 
-* [Costing](Costing.md)
+* [Costing](Costing)
 
-* [FAQs](Frequently-asked-questions.md)
+* [FAQs](Frequently-asked-questions)
